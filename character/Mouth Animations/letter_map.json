@@ -1,0 +1,32 @@
+{
+  "_readme": [
+    "letters: first letter of a syllable -> mouth PNG stem. If the first",
+    "letter is not listed, the syllable's first vowel is looked up instead.",
+    "shout: mouth -> louder mouth, applied when a word is ALL CAPS.",
+    "rest: mouth used for pauses, punctuation and line ends.",
+    "no_vowel: mouth for vowel-less words like 'hmm'."
+  ],
+  "letters": {
+    "a": "agiz1",
+    "ı": "agiz1",
+    "i": "agiz1",
+    "e": "agiz2",
+    "o": "agiz3",
+    "u": "agiz3",
+    "ö": "agiz3",
+    "ü": "agiz3",
+    "m": "agiz8",
+    "b": "agiz8",
+    "p": "agiz8",
+    "f": "agiz7",
+    "v": "agiz7"
+  },
+  "shout": {
+    "agiz1": "agiz5",
+    "agiz2": "agiz5",
+    "agiz3": "agiz6",
+    "agiz4": "agiz5"
+  },
+  "rest": "agiz9",
+  "no_vowel": "agiz8"
+}
